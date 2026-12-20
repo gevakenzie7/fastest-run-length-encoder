@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58/gevakenzie7/fastest-run-length-encoder/reward.svg)](https://make.fun/c/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
 
 Entry for the make.fun bounty
-[Fastest Run-Length Encoder](https://make.fun/c/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
+[Fastest Run-Length Encoder](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
 ($2 prize, 1 paid place, deadline 24 Dec 2026 09:00 WIB).
 
 `main.py` (Python 3.13, standard library only) reads the single
